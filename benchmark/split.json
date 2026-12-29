@@ -1,0 +1,42 @@
+{
+  "source": "amitkumariitm/Alpamayo2-Edge-Comma2k19-Expert-data",
+  "revision": "aa378783f58c29f6a0a2595cfc7230052db6639d",
+  "splits": {
+    "train": {
+      "recordings": [
+        "f6d52ff1dac7eacd",
+        "2fa7885cb5061388",
+        "2c6e2268f10aad37",
+        "f2198720a9d033da",
+        "c64a7ae786780072",
+        "fbd4019d7d4c8294",
+        "9eaf455e3170a877",
+        "48b4973c3f87b500",
+        "586985102e40c852",
+        "795dc4aa14f7b640",
+        "68b6100694c3c869"
+      ],
+      "windows": 598,
+      "sha256": "10a577c0ab50cd867c4ada6a1158725200e3a1b7c7fefbb70516c0f53642ae5a"
+    },
+    "validation": {
+      "recordings": [
+        "7d0e4e2e37b1dcf5",
+        "4b969038e1d59a1a",
+        "c3d1c35352adbc5d"
+      ],
+      "windows": 182,
+      "sha256": "9a128fecc59188c739649e997145adb61568022ed3746fad190db992e3885f9d"
+    },
+    "test": {
+      "recordings": [
+        "0195b4e92904f721",
+        "025b37a25581dbcb",
+        "03b93d5f83de5f66",
+        "0789063d89c362fd"
+      ],
+      "windows": 182,
+      "sha256": "e4039758a0395d3a086e8a552695c82d4c2716527f77550cde9c9d8ccbf2e37a"
+    }
+  }
+}

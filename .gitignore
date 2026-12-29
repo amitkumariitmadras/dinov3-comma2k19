@@ -1,0 +1,12 @@
+.*
+!.gitignore
+__pycache__/
+*.pyc
+*.pt
+*.safetensors
+*.parquet
+*.log
+*.zip
+data/
+model/
+venv/
