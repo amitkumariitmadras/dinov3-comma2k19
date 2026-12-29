@@ -1,7 +1,7 @@
 ---
 license: other
 license_name: dinov3-license
-license_link: LICENSE-DINOv3.md
+license_link: https://github.com/facebookresearch/dinov3/blob/main/LICENSE.md
 base_model: facebook/dinov3-vitb16-pretrain-lvd1689m
 datasets:
 - amitkumariitm/DINOv3-Comma2k19-Temporal-V2-data
