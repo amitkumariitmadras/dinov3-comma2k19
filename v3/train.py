@@ -52,7 +52,9 @@ def epoch(net, ds, opt, ep, smoke=False):
     net.train()
     start = time.time()
     before = [l.attention.q_proj.weight.detach().clone() for l in net.encoder.layer]
-    for j, (x, ix, h, y) in enumerate(ds.batches(ep)):
+    for j, (x, ix, h, y) in enumerate(
+        ds.batches(ep, block=12, batch=14) if ep >= 3 else ds.batches(ep)
+    ):
         opt.zero_grad(set_to_none=True)
         with torch.autocast("cuda", dtype=torch.bfloat16):
             pred = net(x, ix, h)
