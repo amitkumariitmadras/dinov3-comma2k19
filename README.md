@@ -1,3 +1,13 @@
+# V2 · Four-frame DINOv3 on comma2k19
+
+[Open the V2 code and instructions](v2/README.md) · [Benchmark](v2/MODEL.md) · [V1 branch](https://github.com/amitkumariitmadras/dinov3-comma2k19/tree/main)
+
+![Measured results](v2/benchmark/comparison.png)
+
+The root training scripts below reproduce V1. For V2 change into the v2 directory first.
+
+---
+
 # DINOv3 for four-second driving trajectories
 
 Predict eight XY waypoints from one current front-camera image and 20 historical XY positions. This is supervised trajectory regression using [Meta DINOv3 ViT-B/16](https://huggingface.co/facebook/dinov3-vitb16-pretrain-lvd1689m). It does not reproduce self-supervised pretraining. Offline research only.
