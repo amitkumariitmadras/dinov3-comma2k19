@@ -1,0 +1,12 @@
+.env*
+!.env.example
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.parquet
+*.zip
+*.log
+__pycache__/
+.ruff_cache/
+.venv/
